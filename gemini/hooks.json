@@ -1,0 +1,11 @@
+{
+  "agent-dotfiles-version": {
+    "SessionStart": [
+      {
+        "command": "$HOME/agent-tools/record-version.sh antigravity",
+        "timeout": 10,
+        "type": "command"
+      }
+    ]
+  }
+}
